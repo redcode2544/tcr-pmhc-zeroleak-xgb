@@ -2,6 +2,8 @@
 
 > [!IMPORTANT]
 > ข้อมูลโครงสร้าง Node, Tree, Gain, Threshold และ Leaf Weight ทุกตัวในเอกสารนี้สกัดมาจากไฟล์โมเดลจริง [`models/xgb_tuned_seqplus3dplustcrkernel.json`](../models/xgb_tuned_seqplus3dplustcrkernel.json) ที่ทำ **Zero-TCR-Leakage 80/10/10 Test Natural ROC-AUC = `0.8332`**
+>
+> 🔬 **ดูตัวอย่างไฟล์จริง 2 คลาส (Raw + 673 ฟีเจอร์ก่อนเข้าเทรน) พร้อมแกะรอยเส้นทางใน Tree #0:** [`examples/README.md`](../examples/README.md)
 
 ---
 

@@ -3,6 +3,7 @@
 Clean, conflict-free, **100% Zero-TCR-Leakage** paired $\alpha\beta$ TCR–pMHC dataset curated from [`KavrakiLab/STAG_public`](https://github.com/KavrakiLab/STAG_public), together with our **Tuned XGBoost** models (`Seq+3D + OOF TCR-Kernel` and `SeqOnly + OOF TCR-Kernel`) and precomputed 3D contact-residue tokens (`our_tok3d_all.npz`) for direct comparison against [`Panuwid/lstm3d-tcr-pmhc`](https://github.com/Panuwid/lstm3d-tcr-pmhc).
 
 > 📊 **Visual Model Architecture, Real Decision Tree Diagrams & Zero-Leak Tuning Guide:** See [`docs/xgboost_architecture.md`](docs/xgboost_architecture.md)
+> 🔬 **Real 2-Class Sample Files (Raw + Exact 673 Model-Input Features) & Live Tree Trace:** See [`examples/README.md`](examples/README.md)
 
 ---
 
